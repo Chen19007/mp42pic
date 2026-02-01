@@ -1,0 +1,46 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+renum.exe
+mp42pic.exe
+pic2mp4.exe
+mp42ogv.exe
+
+# FFmpeg binaries
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+
+# Cache
+cache.json
+
+# Input/Output directories
+video_input/
+video_output/
+pictures_input/
+pictures_output/
+frames_input/
+frames_output/
+
+# Claude Code settings
+.claude/
+
+# IDE
+.vscode/
+.idea/
+.vs/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temp
+*.tmp
+*.bak
+*~
